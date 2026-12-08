@@ -34,4 +34,4 @@ This shortlist is refreshed automatically every six hours.
 | The Perfect Workout | [Entry Level Personal Trainer](https://www.verticeshq.com/jobs/search?jobId=1097384246&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) | Portland, Oregon, United States |
 | The Perfect Workout | [Entry Level Personal Trainer](https://www.verticeshq.com/jobs/search?jobId=4170582895&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) | Dallas, Texas, United States |
 
-<!-- Pages build: b460706d4a81d8ea31e80741c5bbd525614bf5b7ca67eb8051dd66a35a9ba1af -->
+<!-- Pages build: 1ded478982e13feb1b0f4ef9f67ef524907dc113b71777ce2e32ad8739444045 -->
