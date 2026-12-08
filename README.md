@@ -2,7 +2,9 @@
 
 [Open the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Browse on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme)
 
-This shortlist is refreshed automatically every six hours.
+Listings refresh automatically every six hours.
+
+## Latest listings
 
 | Company | Role | Location |
 | --- | --- | --- |
@@ -34,4 +36,4 @@ This shortlist is refreshed automatically every six hours.
 | The Perfect Workout | [Entry Level Personal Trainer](https://www.verticeshq.com/jobs/search?jobId=1097384246&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) | Portland, Oregon, United States |
 | The Perfect Workout | [Entry Level Personal Trainer](https://www.verticeshq.com/jobs/search?jobId=4170582895&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) | Dallas, Texas, United States |
 
-<!-- Pages build: 0f6e8c2288fc3e48786c0dfa7dbdf913d0a220c65cab55eb39299edba051f7f4 -->
+<!-- Pages build: 6241410f40a3143e34a8bc6c51250ee41160f86e69b2f3491bea5a32077bcdc0 -->
