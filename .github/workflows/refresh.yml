@@ -1,0 +1,24 @@
+name: Refresh job board
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '39 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - board.json
+      - publish.mjs
+      - '.github/workflows/**'
+
+concurrency:
+  group: job-board-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    uses: verticeshq/india-internships/.github/workflows/publish.yml@main
