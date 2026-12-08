@@ -4,7 +4,7 @@
 
 Browse openings for recent graduates and people starting their careers.
 
-**559 openings in the latest refresh** · Updates every six hours
+**559 openings in the latest refresh** · Updates every hour
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -579,4 +579,4 @@ Browse openings for recent graduates and people starting their careers.
 | **Rotational Development Program** | Flexport | Los Angeles, California, United States / New York, New York, United States | 9 Nov 2026 | [View job ↗](https://www.verticeshq.com/jobs/search?jobId=9270701680&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | **Software Engineer, Web Infrastructure** | Notion | New York, New York, United States / San Francisco, California, United States | 9 Nov 2026 | [View job ↗](https://www.verticeshq.com/jobs/search?jobId=9512049122&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<!-- Pages build: c5e16b6bb2bacb0c0252b7e6e6bc979d9082bea4b0385b231cee8b8daa307558 -->
+<!-- Pages build: 8c2f5b0e902a8b12d47a91782997bd02938d08724cfa1d5e3f40a743622ece7a -->
