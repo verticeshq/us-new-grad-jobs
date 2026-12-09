@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-562-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-22-16a34a) ![Companies](https://img.shields.io/badge/Companies-152-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-563-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-23-16a34a) ![Companies](https://img.shields.io/badge/Companies-153-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -14,7 +14,7 @@ Openings for recent graduates and people starting their careers.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 118 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 81 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 75 |
+| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 118 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 81 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 76 |
 | [Engineering - Software](#readme-category-engineering-software) · 37 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 28 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 26 |
 | [Customer Support and Success](#readme-category-customer-support-and-success) · 20 | [Real Estate](#readme-category-real-estate) · 20 | [Operations](#readme-category-operations) · 16 |
 | [Finance and Investment](#readme-category-finance-and-investment) · 14 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 14 | [Marketing and Communications](#readme-category-marketing-and-communications) · 13 |
@@ -248,10 +248,11 @@ Openings for recent graduates and people starting their careers.
 
 ### Sales and Business Growth
 
-75 listings · [Back to categories ↑](#browse-by-category)
+76 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Sonatype | **Associate Sales Engineer** | Remote | 🏠 Remote | 🆕 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5444831504&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ClickHouse | **Account Executive, AI Native (NYC)** | New York, New York | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1053272335&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Tenable, Inc. | **Associate Pre-Sales Engineer - Cybersecurity** | Remote | 🏠 Remote | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5888162772&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Storable | **Business Development Representative** | United States | — | 🆕 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9043051975&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -905,4 +906,4 @@ Openings for recent graduates and people starting their careers.
 | Putnam | **Market Research Operations Associate** | Boston, Massachusetts | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3675176578&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 
-<!-- Pages build: ce45041f72a3ff60f6e3f44936374b323226d1276af0cafb9957b1d870754afe -->
+<!-- Pages build: 02f1ab0a2c869658d5d73e807acecd4c718bdc86a7d491c78ef7778655ac45a3 -->
