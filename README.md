@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-543-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-1-16a34a) ![Companies](https://img.shields.io/badge/Companies-146-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-542-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-5-16a34a) ![Companies](https://img.shields.io/badge/Companies-148-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -14,11 +14,11 @@ Openings for recent graduates and people starting their careers.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 121 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 82 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 73 |
-| [Engineering - Software](#readme-category-engineering-software) · 31 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 26 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 25 |
-| [Customer Support and Success](#readme-category-customer-support-and-success) · 24 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 20 | [Real Estate](#readme-category-real-estate) · 17 |
-| [Consulting](#readme-category-consulting) · 15 | [Operations](#readme-category-operations) · 14 | [Finance and Investment](#readme-category-finance-and-investment) · 12 |
-| [Marketing and Communications](#readme-category-marketing-and-communications) · 12 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 9 | [Data and Analytics](#readme-category-data-and-analytics) · 5 |
+| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 121 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 82 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 74 |
+| [Engineering - Software](#readme-category-engineering-software) · 31 | [Customer Support and Success](#readme-category-customer-support-and-success) · 25 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 25 |
+| [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 22 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 20 | [Real Estate](#readme-category-real-estate) · 17 |
+| [Consulting](#readme-category-consulting) · 15 | [Operations](#readme-category-operations) · 14 | [Marketing and Communications](#readme-category-marketing-and-communications) · 13 |
+| [Finance and Investment](#readme-category-finance-and-investment) · 12 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 9 | [Data and Analytics](#readme-category-data-and-analytics) · 5 |
 | [Information Technology](#readme-category-information-technology) · 5 | [Other / General](#readme-category-other-general) · 5 | [Product Management](#readme-category-product-management) · 5 |
 | [Project and Program Management](#readme-category-project-and-program-management) · 5 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 5 | [Education and Training](#readme-category-education-and-training) · 4 |
 | [Engineering (General)](#readme-category-engineering-general) · 4 | [Security (IT/Physical)](#readme-category-security-it-physical) · 4 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 3 |
@@ -252,11 +252,11 @@ Openings for recent graduates and people starting their careers.
 
 ### Sales and Business Growth
 
-73 listings · [Back to categories ↑](#browse-by-category)
+74 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Zuru | **Junior Key Account Manager - Walmart** | Bentonville, Arkansas / United States | 🏢 On-site | 🆕 13 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2614761798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Zuru | **Junior Key Account Manager - Walmart** | Bentonville, Arkansas / United States | 🏢 On-site | 13 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2614761798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ClickHouse | **Account Executive, AI Native (West)** | San Francisco, California | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1029061827&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | The New York Times | **Client Coordinator** | New York, New York | 🔀 Hybrid | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1079108249&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Avetta, LLC | **Inside Sales Representative** | Lehi, Utah | 🔀 Hybrid | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3158661230&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -292,6 +292,7 @@ Openings for recent graduates and people starting their careers.
 | Grafana Labs | **Sales Development Representative \| United States \| Remote** | Remote | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6976618763&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | KKR | **Sales Consultant** | Wayne, New Jersey | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7202685328&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ClickUp | **Business Development Representative (AMER)** | San Diego, California | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8974776265&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Floqast | **Inside Sales Representative, Expansion Sales** | Los Angeles, California / New York, New York +2 more | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9333091597&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Tucows Inc. | **Fiber Sales Representative (W2 base + Commission)** | Raleigh, North Carolina | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1052955382&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | BeyondTrust | **Business Development Representative** | Atlanta, Georgia | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1878873964&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Reformation | **Sales Associate, Part-Time - Soho** | New York, New York | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2136285053&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -370,40 +371,39 @@ Openings for recent graduates and people starting their careers.
 | C3 AI | **Platform Full-Stack Engineer, New Grad 2027** | Redwood City, California | — | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6644037885&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | C3 AI | **Associate Site Reliability Engineer/Site Reliability Engineer** | Redwood City, California | — | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7763893493&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-legal-risk-and-compliance"></a>
+<a name="readme-category-customer-support-and-success"></a>
 
-### Legal, Risk and Compliance
+### Customer Support and Success
 
-26 listings · [Back to categories ↑](#browse-by-category)
+25 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1969847817&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2757307336&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4773540574&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4835956913&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6717524320&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6831604828&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7342393580&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7377206532&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8186641749&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9270800056&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9749094447&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9882043684&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Bonners Ferry, Idaho | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4551395028&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| KKR | **Legal - Credit Investing - Associate Paralegal** | Boston, Massachusetts | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4218409590&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| GLG | **Associate, Service - Global Law** | New York, New York | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5325968030&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Certified DCWP Process Server** | Brooklyn, New York | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1987350188&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Torrance, California | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6840992802&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Rome, New York | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9259953512&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Vultr | **Privacy Analyst** | Remote | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3714815479&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Redmond, Washington | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1069155424&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Colorado Springs, Colorado | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2518621678&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Hagerstown, Maryland | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5870616471&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Palm Bay, Florida | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6122592010&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Hillsboro, Oregon | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8986299919&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server - Oklahoma** | Muskogee, Oklahoma | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9438690033&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Legal Process Server** | Indianapolis, Indiana | 🏠 Remote | 14 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9883604215&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DoorDash USA | **Representative, Voice Ordering Accessibility - Tempe, AZ** | Tempe, Arizona | 🏢 On-site | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6288987235&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DigitalOcean | **Associate Cloud Support Engineer** | Austin, Texas | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1082186332&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DigitalOcean | **Associate Cloud Support Engineer** | Seattle, Washington | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2893528184&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Economicmodeling | **Customer Success Associate - 1119** | Moscow, Idaho | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3795242608&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DigitalOcean | **Associate Cloud Support Engineer** | Denver, Colorado | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3982415721&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DigitalOcean | **Associate Cloud Support Engineer** | Boston, Massachusetts | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7742935865&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DigitalOcean | **Associate Cloud Support Engineer** | San Francisco, California | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9902047506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Datadog | **Associate Customer Success Manager - Boston** | Boston, Massachusetts | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7132535082&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Uber Freight | **US Customs - Customs Entry Specialist** | Laredo, Texas | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3508922170&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Hudl | **Support Representative, Tier One (Youth, Club and High School)** | Lincoln, Nebraska | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3661651756&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Healthcare Associate (December 2026 Graduates)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1825407341&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Healthcare Associate (Class of 2027)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2486950183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (Class of 2027)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3064533173&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Healthcare Associate (December 2026 Graduates)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4318144873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (December 2026 Graduates)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6061709493&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (Class of 2027)** | Phoenix, Arizona | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6663440835&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (Class of 2027)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6765556567&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (December 2026 Graduates)** | San Francisco, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7449377029&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Healthcare Associate (Class of 2027)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7716726049&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (January Start)** | Phoenix, Arizona | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8205522242&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (December 2026 Graduates)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9146357563&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Guidepoint | **Client Service Associate (Class of 2027)** | San Francisco, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9411507668&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Hudl | **Associate Implementation Consultant** | Lincoln, Nebraska / Omaha, Nebraska | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1003269836&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Roblox | **Developer Engagement Team (Contract)** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7957565803&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Bugcrowd | **Customer Support Engineer** | Remote | 🏠 Remote | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5611241297&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-production-and-manufacturing"></a>
 
@@ -439,38 +439,36 @@ Openings for recent graduates and people starting their careers.
 | Twist Bioscience | **Manufacturing Associate - Specialty Production** | Portland, Oregon | 🏢 On-site | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1561425120&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Twist Bioscience | **Manufacturing Associate - Gene Production** | Portland, Oregon | 🏢 On-site | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5715462253&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-customer-support-and-success"></a>
+<a name="readme-category-legal-risk-and-compliance"></a>
 
-### Customer Support and Success
+### Legal, Risk and Compliance
 
-24 listings · [Back to categories ↑](#browse-by-category)
+22 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| DigitalOcean | **Associate Cloud Support Engineer** | Austin, Texas | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1082186332&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DigitalOcean | **Associate Cloud Support Engineer** | Seattle, Washington | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2893528184&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Economicmodeling | **Customer Success Associate - 1119** | Moscow, Idaho | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3795242608&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DigitalOcean | **Associate Cloud Support Engineer** | Denver, Colorado | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3982415721&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DigitalOcean | **Associate Cloud Support Engineer** | Boston, Massachusetts | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7742935865&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DigitalOcean | **Associate Cloud Support Engineer** | San Francisco, California | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9902047506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datadog | **Associate Customer Success Manager - Boston** | Boston, Massachusetts | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7132535082&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Uber Freight | **US Customs - Customs Entry Specialist** | Laredo, Texas | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3508922170&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Hudl | **Support Representative, Tier One (Youth, Club and High School)** | Lincoln, Nebraska | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3661651756&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Healthcare Associate (December 2026 Graduates)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1825407341&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Healthcare Associate (Class of 2027)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2486950183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (Class of 2027)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3064533173&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Healthcare Associate (December 2026 Graduates)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4318144873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (December 2026 Graduates)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6061709493&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (Class of 2027)** | Phoenix, Arizona | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6663440835&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (Class of 2027)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6765556567&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (December 2026 Graduates)** | San Francisco, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7449377029&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Healthcare Associate (Class of 2027)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7716726049&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (January Start)** | Phoenix, Arizona | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8205522242&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (December 2026 Graduates)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9146357563&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Guidepoint | **Client Service Associate (Class of 2027)** | San Francisco, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9411507668&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Hudl | **Associate Implementation Consultant** | Lincoln, Nebraska / Omaha, Nebraska | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1003269836&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Roblox | **Developer Engagement Team (Contract)** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7957565803&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Bugcrowd | **Customer Support Engineer** | Remote | 🏠 Remote | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5611241297&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4513108353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9304371239&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9614281681&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1969847817&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2757307336&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4773540574&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4835956913&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6717524320&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6831604828&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7342393580&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7377206532&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8186641749&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9270800056&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9749094447&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9882043684&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Legal Process Server** | Bonners Ferry, Idaho | 🏠 Remote | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4551395028&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| KKR | **Legal - Credit Investing - Associate Paralegal** | Boston, Massachusetts | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4218409590&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| GLG | **Associate, Service - Global Law** | New York, New York | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5325968030&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Certified DCWP Process Server** | Brooklyn, New York | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1987350188&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Legal Process Server** | Torrance, California | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6840992802&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Legal Process Server** | Rome, New York | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9259953512&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Vultr | **Privacy Analyst** | Remote | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3714815479&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-supply-chain-logistics-and-procurement"></a>
 
@@ -574,6 +572,28 @@ Openings for recent graduates and people starting their careers.
 | Twist Bioscience | **Shipping Coordinator** | Portland, Oregon | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9054575507&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SupplyHouse.com | **Freight Associate** | Canal Winchester, Ohio | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1096091796&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
+<a name="readme-category-marketing-and-communications"></a>
+
+### Marketing and Communications
+
+13 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Gohighlevel | **Product Marketing Associate I** | Dallas, Texas | 🔀 Hybrid | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1952281506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Entrata | **Social Media Specialist** | Lehi, Utah | 🔀 Hybrid | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2885392632&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Skydio | **Field Marketing Associate** | Remote | 🏠 Remote | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9333606939&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Nebius | **Communications Associate** | United States | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129614690&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Power Digital | **Fashion Paid Advertising Specialist, Client Experience** | Remote | 🏠 Remote | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1406141864&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Monks | **Associate Media Buyer, Video &amp; OOH** | United States | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1393598101&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Elfbeauty | **Copywriter, rhode** | Beverly Hills, California | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4301163473&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Skillz Inc. | **Public Relations Associate** | Las Vegas, Nevada | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9336472119&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Burson | **Associate, Financial Communications, Litigation &amp; Government Investigations- Burson Buchanan** | New York, New York | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1026431856&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Burson | **Assistant Account Executive, Corporate &amp; Public Affairs - Burson** | Washington D.C., District of Columbia | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1882629598&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Burson | **Assistant Account Executive, Corporate &amp; Public Affairs - Burson** | New York, New York | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3182568067&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Burson | **Assistant Account Executive, Corporate &amp; Public Affairs - Burson** | Chicago, Illinois | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3296000550&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DEPT® | **Account Coordinator, Programmatic** | Portland, Oregon / Arizona +2 more | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5709462901&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
 <a name="readme-category-finance-and-investment"></a>
 
 ### Finance and Investment
@@ -594,27 +614,6 @@ Openings for recent graduates and people starting their careers.
 | Lincoln International | **Associate, Capital Advisory** | Chicago, Illinois | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3427885490&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AQR | **Junior Trading Analyst** | Greenwich, Connecticut | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1085085461&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Graviton Research Capital LLP | **Quantitative Researcher - 2027 Graduates** | New York, New York | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5235109781&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
-<a name="readme-category-marketing-and-communications"></a>
-
-### Marketing and Communications
-
-12 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Entrata | **Social Media Specialist** | Lehi, Utah | 🔀 Hybrid | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2885392632&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Skydio | **Field Marketing Associate** | Remote | 🏠 Remote | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9333606939&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Nebius | **Communications Associate** | United States | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129614690&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Power Digital | **Fashion Paid Advertising Specialist, Client Experience** | Remote | 🏠 Remote | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1406141864&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Monks | **Associate Media Buyer, Video &amp; OOH** | United States | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1393598101&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Elfbeauty | **Copywriter, rhode** | Beverly Hills, California | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4301163473&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Skillz Inc. | **Public Relations Associate** | Las Vegas, Nevada | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9336472119&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Burson | **Associate, Financial Communications, Litigation &amp; Government Investigations- Burson Buchanan** | New York, New York | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1026431856&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Burson | **Assistant Account Executive, Corporate &amp; Public Affairs - Burson** | Washington D.C., District of Columbia | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1882629598&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Burson | **Assistant Account Executive, Corporate &amp; Public Affairs - Burson** | New York, New York | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3182568067&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Burson | **Assistant Account Executive, Corporate &amp; Public Affairs - Burson** | Chicago, Illinois | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3296000550&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DEPT® | **Account Coordinator, Programmatic** | Portland, Oregon / Arizona +2 more | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5709462901&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-human-resources-and-recruitment"></a>
 
@@ -886,4 +885,4 @@ Openings for recent graduates and people starting their careers.
 | Putnam | **Market Research Operations Associate** | Boston, Massachusetts | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3675176578&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 
-<!-- Pages build: 45938dd17c4acfe80b7b089ffaf71b2267a438bef5b7eb467af9736a0f9fde3e -->
+<!-- Pages build: 26631797f121447fc8f65dd81196c318bf06e9a776a7d8c5030299b21e1ac412 -->
