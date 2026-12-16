@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-542-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-5-16a34a) ![Companies](https://img.shields.io/badge/Companies-148-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-546-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-6-16a34a) ![Companies](https://img.shields.io/badge/Companies-152-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -14,16 +14,16 @@ Openings for recent graduates and people starting their careers.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 121 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 82 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 74 |
-| [Engineering - Software](#readme-category-engineering-software) · 31 | [Customer Support and Success](#readme-category-customer-support-and-success) · 25 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 25 |
-| [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 22 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 20 | [Real Estate](#readme-category-real-estate) · 17 |
+| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 121 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 81 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 77 |
+| [Engineering - Software](#readme-category-engineering-software) · 33 | [Customer Support and Success](#readme-category-customer-support-and-success) · 28 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 24 |
+| [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 22 | [Real Estate](#readme-category-real-estate) · 19 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 17 |
 | [Consulting](#readme-category-consulting) · 15 | [Operations](#readme-category-operations) · 14 | [Marketing and Communications](#readme-category-marketing-and-communications) · 13 |
-| [Finance and Investment](#readme-category-finance-and-investment) · 12 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 9 | [Data and Analytics](#readme-category-data-and-analytics) · 5 |
-| [Information Technology](#readme-category-information-technology) · 5 | [Other / General](#readme-category-other-general) · 5 | [Product Management](#readme-category-product-management) · 5 |
-| [Project and Program Management](#readme-category-project-and-program-management) · 5 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 5 | [Education and Training](#readme-category-education-and-training) · 4 |
-| [Engineering (General)](#readme-category-engineering-general) · 4 | [Security (IT/Physical)](#readme-category-security-it-physical) · 4 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 3 |
-| [Engineering - Mechanical](#readme-category-engineering-mechanical) · 3 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 2 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 2 |
-| [Engineering - Hardware](#readme-category-engineering-hardware) · 2 | [Technical Support](#readme-category-technical-support) · 2 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 1 |
+| [Finance and Investment](#readme-category-finance-and-investment) · 11 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 9 | [Information Technology](#readme-category-information-technology) · 6 |
+| [Security (IT/Physical)](#readme-category-security-it-physical) · 6 | [Data and Analytics](#readme-category-data-and-analytics) · 5 | [Other / General](#readme-category-other-general) · 5 |
+| [Product Management](#readme-category-product-management) · 5 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 5 | [Education and Training](#readme-category-education-and-training) · 4 |
+| [Project and Program Management](#readme-category-project-and-program-management) · 4 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 3 | [Engineering (General)](#readme-category-engineering-general) · 3 |
+| [Administrative and Office Support](#readme-category-administrative-and-office-support) · 2 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 2 | [Engineering - Hardware](#readme-category-engineering-hardware) · 2 |
+| [Engineering - Mechanical](#readme-category-engineering-mechanical) · 2 | [Technical Support](#readme-category-technical-support) · 2 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 1 |
 | [Business Development](#readme-category-business-development) · 1 | [Client Support and Success](#readme-category-client-support-and-success) · 1 | [General Management](#readme-category-general-management) · 1 |
 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 1 | [Research and Science](#readme-category-research-and-science) · 1 |  |
 
@@ -35,6 +35,11 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Ennoble Care | **Nurse Practitioner/Physician Assistant (Easton, PA)** | Easton, Pennsylvania | — | 🆕 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9081609545&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **General Dentist** | Bryn Mawr, Pennsylvania / Philadelphia, Pennsylvania | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1062599986&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **General Dentist** | Camp Hill, Pennsylvania | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1071895879&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **Endodontist** | Camp Hill, Pennsylvania | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2564433549&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **Periodontist** | Camp Hill, Pennsylvania | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3879129402&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/ Physician Assistant (Fayetteville, NC)** | Fayetteville, North Carolina | 🏢 On-site | 12 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7025719925&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner or Physician Assistant (Orlando, FL)** | Orlando, Florida | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1118980553&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Dental 365 | **Dental Hygienist (Welcoming Bonus)** | North Kingstown, Rhode Island | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3447246752&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -49,7 +54,6 @@ Openings for recent graduates and people starting their careers.
 | Ennoble Care | **Part-Time Nurse Practitioner or Physician Assistant (Muskogee County, Oklahoma)** | Muskogee, Oklahoma | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9808920973&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/Physician Assistant (Columbia County/Schuylkill County/Carbon County, PA)** | Pennsylvania | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1048137864&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/Physician Assistant (Luzerne County/Wayne County/Lackawanna County, PA)** | Pennsylvania | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1149862740&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Ennoble Care | **Nurse Practitioner or Physician Assistant (Gulf Breeze, FL)** | Gulf Breeze, Florida | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4477800945&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Iterative Health | **Clinical Research Coordinator I - Nurse - Waterford, Connecticut** | Waterford, Connecticut | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4715037248&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Dialysis APP for facilities (Texarkana, TX/AR)** | Texarkana, Texas | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7303620335&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Iterative Health | **Clinical Research Coordinator I - Nurse - Clifton, NJ** | Clifton, New Jersey | — | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9376497396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -98,11 +102,9 @@ Openings for recent graduates and people starting their careers.
 | Ennoble Care | **FT/PT Options-Nurse Practitioner or Physician Assistant (Northeast Oklahoma City)** | Oklahoma City, Oklahoma | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2219760886&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Dental 365 | **Prosthodontist** | Camp Hill, Pennsylvania | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2498735088&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **\*Dialysis Nurse Practitioner or Physician Assistant** | United States | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2625808780&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Ennoble Care | **Nurse Practitioner or Physician Assistant (Mobile, AL)** | Mobile, Alabama | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2637079197&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner or Physician Assistant (Sanford/Sarasota. FL)** | Sarasota, Florida | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2731081373&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/Physician Assistant (Wichita, Kansas)** | Wichita, Kansas | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2776068548&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner or Physician Assistant (Manhattan, NY)** | New York, New York | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3257904156&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Ennoble Care | **Nurse Practitioner or Physician Assistant (Panama City Beach, FL)** | Panama City Beach, Florida | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4351784969&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **SNF Advanced Provider (Sandusky, OH)** | Sandusky, Ohio | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4522223048&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/Physician Assistant (Topeka, Kansas)** | Topeka, Kansas | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4651816861&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner or Physician Assistant (Mcpherson/Salina, KS)** | Salina, Kansas | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4868364758&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -118,10 +120,8 @@ Openings for recent graduates and people starting their careers.
 | Precision Medicine Group | **Registered Histotechnician** | Winston-Salem, North Carolina | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7070799935&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner or Physician Assistant-(Camden, NJ)** | Camden, New Jersey | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7356254759&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/Physician Assistant (Joplin, MO)** | Joplin, Missouri | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7409184069&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Ennoble Care | **Nurse Practitioner or Physician Assistant (Monroeville, AL)** | Monroeville, Alabama | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7922253189&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Dialysis Nurse Practitioner or Physician Assistant (Fort Smith, AR)** | Fort Smith, Arkansas | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8109143441&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Dialysis Nurse Practitioner or Physician Assistant (Fayetteville, AR)** | Fayetteville, Arkansas | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8148339846&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Ennoble Care | **Nurse Practitioner/ Physician Assistant (Montgomery County, PA)** | Montgomery County, Pennsylvania | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8562193946&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Advanced Practice Provider (Delaware County)** | Delaware County, Pennsylvania | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8982561369&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **FT/PT Options-Advanced Practice Provider (Brooklyn, NY)** | Brooklyn, New York | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8989309414&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Nurse Practitioner/ Physician Assistant (Boston, MA)** | Boston, Massachusetts | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9485205853&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -161,16 +161,18 @@ Openings for recent graduates and people starting their careers.
 
 ### Healthcare - Non-Clinical
 
-82 listings · [Back to categories ↑](#browse-by-category)
+81 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Datavant | **Health Information Specialist I - Ogden, UT (8837)** | Remote | 🏠 Remote | 🆕 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9092825986&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Datavant | **Health Information Specialist I** | Worcester, Massachusetts | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1068995586&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Iterative Health | **Clinical Research Systems Specialist (eSource)** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3066901706&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Blink Health | **Warehouse Associate \| Onsite- Chesterfield, MO** | Chesterfield, Missouri | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1064931406&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I - Entry Level-9072** | South Carolina | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1151686420&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I -Entry Level-9109** | Texas | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1358668024&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist 1 - Onsite Beaver Dam** | Beaver Dam, Wisconsin | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4331711663&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Onsite Health Information Specialist I** | Oxford, Mississippi | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4649348607&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datavant | **Health Information Specialist I** | Texas, Louisiana | 🏠 Remote | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1119578146&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Area Health Information Specialist I** | Camden, New Jersey | 🏢 On-site | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2848690849&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | New Hampshire | 🏢 On-site | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3987261996&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | Waukesha, Wisconsin | 🏢 On-site | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9169765364&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -218,9 +220,7 @@ Openings for recent graduates and people starting their careers.
 | The Perfect Workout | **Entry Level Personal Trainer** | La Crescenta-Montrose, California | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4442646315&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | Indianapolis, Indiana | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4567133562&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | Toledo, Ohio | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5149890169&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datavant | **Area Health Information Specialist I** | Fairfax, Virginia | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5224752332&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Iterative Health | **Clinical Research Coordinator I - Port Arthur, TX - Phlebotomist, MA &amp; LPNs welcome!** | Port Arthur, Texas | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5369615913&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datavant | **Health Information Specialist I** | West Palm Beach, Florida | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5538970558&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Area Health Information Specialist I** | Tulsa, Oklahoma | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5657830138&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | Valparaiso, Indiana | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6560566080&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | Palm Springs, California | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6765582755&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -236,7 +236,6 @@ Openings for recent graduates and people starting their careers.
 | Datavant | **Health Information Specialist I** | Little Rock, Arkansas | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9410834874&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist-I** | Rochester, New York | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9603128142&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I-Entry Level-8924** | Tennessee | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9942372385&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Dental 365 | **Dental Front Desk Coordinator** | Sparta, New Jersey | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2115242802&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Per Diem Certified Nursing Assistant (Wichita, KS)** | Wichita, Kansas | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1117758778&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Certified Home Health Aide (Salem County, NJ)** | Salem County, New Jersey | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2336124267&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ennoble Care | **Patient Onboarding Associate (Marlton, NJ)** | Marlton, New Jersey | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4252069819&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -252,10 +251,14 @@ Openings for recent graduates and people starting their careers.
 
 ### Sales and Business Growth
 
-74 listings · [Back to categories ↑](#browse-by-category)
+77 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Nextiva | **Inside Sales Representative, XBert AI Customer Expansion** | Scottsdale, Arizona | 🏢 On-site | 🆕 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1102000435&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Snowflake | **Sales Development Representative** | Denver, Colorado | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2083678050&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Telnyx | **Business Development Representative** | Denver, Colorado | — | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8300638013&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Reformation | **Sales Associate, Full-Time - Upper East Side** | Upper East Side, New York | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8573291791&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Zuru | **Junior Key Account Manager - Walmart** | Bentonville, Arkansas / United States | 🏢 On-site | 13 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2614761798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ClickHouse | **Account Executive, AI Native (West)** | San Francisco, California | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1029061827&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | The New York Times | **Client Coordinator** | New York, New York | 🔀 Hybrid | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1079108249&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -300,7 +303,6 @@ Openings for recent graduates and people starting their careers.
 | Guidepoint | **Business Development Associate** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3221838925&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Reformation | **Sales Associate, Full-Time - Beverly Hills - Los Angeles, CA** | Beverly Hills, California | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3701436481&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Conga | **Sales Development Representative II** | Houston, Texas | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3747425898&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Reformation | **Sales Associate, Full-Time - Short Hills** | Short Hills, New Jersey | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4209393866&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Guidepoint | **Business Development Associate** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7863979073&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Economicmodeling | **Associate Account Executive - 1099** | Moscow, Idaho | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8554342080&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Reformation | **Sales Associate, Full-Time - Stanford Shopping Center** | Palo Alto, California | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9234770434&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -335,10 +337,12 @@ Openings for recent graduates and people starting their careers.
 
 ### Engineering - Software
 
-31 listings · [Back to categories ↑](#browse-by-category)
+33 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Burson | **Data Platform Engineer (Account Executive) - Burson** | Atlanta, Georgia | 🔀 Hybrid | 🆕 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1145735468&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| LaunchDarkly | **Demo Engineer** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2725472316&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Gruve | **Junior Full Stack Developer** | California | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8428495175&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Pure Storage | **Software Engineer, Hyperscale CI and Testfleet Support** | Santa Clara, California | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9802101699&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SingleStore | **Software Engineer-Helios-New Grad 2027** | United States | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1142112453&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -375,18 +379,21 @@ Openings for recent graduates and people starting their careers.
 
 ### Customer Support and Success
 
-25 listings · [Back to categories ↑](#browse-by-category)
+28 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| DoorDash USA | **Representative, Voice Ordering Accessibility - Tempe, AZ** | Tempe, Arizona | 🏢 On-site | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6288987235&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| GHX | **Managed Services Analyst II** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1153095304&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **Dental Front Desk Coordinator** | Sparta, New Jersey | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3314348542&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DoorDash USA | **Representative, Voice Ordering Accessibility - Tempe, AZ** | Tempe, Arizona | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6288987235&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Xometry | **Order Processing Associate** | Lexington, Kentucky | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6650958068&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Xometry | **Order Processing Associate** | Los Angeles, California | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9798493166&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | DigitalOcean | **Associate Cloud Support Engineer** | Austin, Texas | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1082186332&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | DigitalOcean | **Associate Cloud Support Engineer** | Seattle, Washington | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2893528184&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Economicmodeling | **Customer Success Associate - 1119** | Moscow, Idaho | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3795242608&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | DigitalOcean | **Associate Cloud Support Engineer** | Denver, Colorado | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3982415721&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | DigitalOcean | **Associate Cloud Support Engineer** | Boston, Massachusetts | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7742935865&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | DigitalOcean | **Associate Cloud Support Engineer** | San Francisco, California | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9902047506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datadog | **Associate Customer Success Manager - Boston** | Boston, Massachusetts | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7132535082&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Uber Freight | **US Customs - Customs Entry Specialist** | Laredo, Texas | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3508922170&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Hudl | **Support Representative, Tier One (Youth, Club and High School)** | Lincoln, Nebraska | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3661651756&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Guidepoint | **Client Service Healthcare Associate (December 2026 Graduates)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1825407341&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -409,16 +416,16 @@ Openings for recent graduates and people starting their careers.
 
 ### Production and Manufacturing
 
-25 listings · [Back to categories ↑](#browse-by-category)
+24 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Holistic Industries | **Packaging Associate** | Sinking Spring, Pennsylvania | — | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1246525021&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln Property Company | **Maintenance Technician** | Princeton, New Jersey | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1052978701&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Holistic Industries | **Postharvest Associate** | Capitol Heights, Maryland | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4258188376&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Holistic Industries | **Postharvest Associate** | Mount Orab, Ohio | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4539284600&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Holistic Industries | **Cultivation Associate** | Capitol Heights, Maryland | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5135435100&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Figure AI | **Production Associate (Day and Swing Shift)** | San Jose, California | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6513465612&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Precision Medicine Group | **Inventory Associate II** | Frederick, Maryland | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8626951288&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lyft | **Fleet Operations Associate (Day Shift)** | Nashville, Tennessee | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5564759201&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lyft | **Fleet Operations Associate (Swing Shift)** | Nashville, Tennessee | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8042660290&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Cottonwood Residential | **Maintenance Technician I at The Orchards at Cherry Creek Park Apartments** | Centennial, Colorado | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9611385245&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -437,7 +444,6 @@ Openings for recent graduates and people starting their careers.
 | SupplyHouse.com | **Fulfillment Associate (TX)** | Farmers Branch, Texas | — | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8342738854&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Twist Bioscience | **Manufacturing Associate - IgG** | Portland, Oregon | 🏢 On-site | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1040318243&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Twist Bioscience | **Manufacturing Associate - Specialty Production** | Portland, Oregon | 🏢 On-site | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1561425120&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Twist Bioscience | **Manufacturing Associate - Gene Production** | Portland, Oregon | 🏢 On-site | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5715462253&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-legal-risk-and-compliance"></a>
 
@@ -447,9 +453,9 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4513108353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9304371239&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9614281681&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4513108353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9304371239&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9614281681&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1969847817&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2757307336&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ABC Legal Services | **Data Entry Specialist, Remote** | Remote | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4773540574&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -470,43 +476,16 @@ Openings for recent graduates and people starting their careers.
 | ABC Legal Services | **Legal Process Server** | Rome, New York | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9259953512&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Vultr | **Privacy Analyst** | Remote | 🏠 Remote | 17 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3714815479&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-supply-chain-logistics-and-procurement"></a>
-
-### Supply Chain, Logistics and Procurement
-
-20 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Flexport | **Copy of Global Operations Specialist** | Denver, Colorado | 🏢 On-site | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1655597367&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Pditechnologies | **Inventory &amp; Fulfillment Associate** | Austin, Texas | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1094708185&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Holistic Industries | **Fulfillment Associate** | Capitol Heights, Maryland | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1104021621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| EOS IT Solutions | **Logistics Associate** | Hayward, California | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4095263596&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Precision Medicine Group | **Inventory Associate II** | Frederick, Maryland | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4207283367&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Uber Freight | **Intermodal Dray Ops Specialist** | Chicago, Illinois | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5312915991&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Uber Freight | **Management Trainee Professional (New Grad) - 2027** | Exton, Pennsylvania | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6581057782&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Uber Freight | **Intermodal Dray Ops Specialist (International Team)** | Chicago, Illinois | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6685142187&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Uber Freight | **Management Trainee Professional (New Grad) - 2027** | Newport, Kentucky | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7174035784&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ShipBob, Inc. | **South Hub - Solicitud de Empleado Temporal a Tiempo Completo** | Fort Worth, Texas | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1006430825&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ShipBob, Inc. | **SIC - Solicitud de Empleado Temporal a Tiempo Completo** | North Aurora, Illinois | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4722048482&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| ShipBob, Inc. | **ICQA Associate** | North Aurora, Illinois | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9978866320&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Flexport | **Global Operations Specialist** | Los Angeles, California | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7388520176&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Twist Bioscience | **Material Handler** | South San Francisco, California | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7639783518&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Flexport | **Global Operations Specialist** | New York, New York | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8005414375&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Flexport | **Global Operations Specialist** | San Francisco, California | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9424621918&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Flexport | **Global Operations Specialist** | Atlanta, Georgia | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9692506830&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| EOS IT Solutions | **Deployment Technician** | Los Angeles, California | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1364763342&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| AppDirect | **Warehouse Associate** | Salt Lake City, Utah | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1997466919&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| SupplyHouse.com | **Local Delivery Driver** | Melville, New York | — | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7026864146&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
 <a name="readme-category-real-estate"></a>
 
 ### Real Estate
 
-17 listings · [Back to categories ↑](#browse-by-category)
+19 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Lincoln Property Company | **Assistant Property Manager** | Chantilly, Virginia | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3552583968&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Lincoln Property Company | **Assistant Property Manager** | Bethesda, Maryland | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4106238511&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln Property Company | **Analyst, Acquisitions and Development** | New York, New York | 🏢 On-site | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9955307044&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln Property Company | **Property Coordinator** | Los Angeles, California | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9510637961&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln Property Company | **Assistant Property Manager** | Tampa, Florida | 🏢 On-site | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9792005855&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -524,6 +503,32 @@ Openings for recent graduates and people starting their careers.
 | Lincoln Property Company | **Property Coordinator - Part-Time** | Corona, California | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8846176673&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln Property Company | **Assistant Property Manager** | Washington D.C., District of Columbia | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1204362472&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln Property Company | **Assistant Property Manager** | Arlington, Virginia | 🏢 On-site | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3295819030&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
+<a name="readme-category-supply-chain-logistics-and-procurement"></a>
+
+### Supply Chain, Logistics and Procurement
+
+17 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Flexport | **Copy of Global Operations Specialist** | Denver, Colorado | 🏢 On-site | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1655597367&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Holistic Industries | **Fulfillment Associate** | Capitol Heights, Maryland | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1104021621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| EOS IT Solutions | **Logistics Associate** | Hayward, California | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4095263596&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Uber Freight | **Intermodal Dray Ops Specialist** | Chicago, Illinois | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5312915991&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Uber Freight | **Management Trainee Professional (New Grad) - 2027** | Exton, Pennsylvania | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6581057782&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Uber Freight | **Intermodal Dray Ops Specialist (International Team)** | Chicago, Illinois | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6685142187&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Uber Freight | **Management Trainee Professional (New Grad) - 2027** | Newport, Kentucky | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7174035784&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ShipBob, Inc. | **South Hub - Solicitud de Empleado Temporal a Tiempo Completo** | Fort Worth, Texas | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1006430825&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ShipBob, Inc. | **SIC - Solicitud de Empleado Temporal a Tiempo Completo** | North Aurora, Illinois | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4722048482&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| ShipBob, Inc. | **ICQA Associate** | North Aurora, Illinois | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9978866320&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Global Operations Specialist** | Los Angeles, California | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7388520176&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Twist Bioscience | **Material Handler** | South San Francisco, California | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7639783518&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Global Operations Specialist** | New York, New York | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8005414375&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Global Operations Specialist** | San Francisco, California | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9424621918&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Global Operations Specialist** | Atlanta, Georgia | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9692506830&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| AppDirect | **Warehouse Associate** | Salt Lake City, Utah | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1997466919&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SupplyHouse.com | **Local Delivery Driver** | Melville, New York | — | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7026864146&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-consulting"></a>
 
@@ -580,10 +585,10 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Gohighlevel | **Product Marketing Associate I** | Dallas, Texas | 🔀 Hybrid | 🆕 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1952281506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Gohighlevel | **Product Marketing Associate I** | Dallas, Texas | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1952281506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sony Music Entertainment | **Amazon Sales Coordinator - Ceremony Of Roses** | New York, New York | — | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5086428517&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Entrata | **Social Media Specialist** | Lehi, Utah | 🔀 Hybrid | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2885392632&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Skydio | **Field Marketing Associate** | Remote | 🏠 Remote | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9333606939&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Nebius | **Communications Associate** | United States | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129614690&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Power Digital | **Fashion Paid Advertising Specialist, Client Experience** | Remote | 🏠 Remote | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1406141864&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Monks | **Associate Media Buyer, Video &amp; OOH** | United States | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1393598101&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Elfbeauty | **Copywriter, rhode** | Beverly Hills, California | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4301163473&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -598,7 +603,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Finance and Investment
 
-12 listings · [Back to categories ↑](#browse-by-category)
+11 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -608,7 +613,6 @@ Openings for recent graduates and people starting their careers.
 | Qualtrics | **Billing Specialist** | Provo, Utah | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9181360640&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AQR | **2027 Portfolio Finance Analyst** | Greenwich, Connecticut | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1916351718&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | KKR | **Portfolio Construction &amp; Asset Allocation Analyst / Associate (Private Market)** | New York, New York | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6041516506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Flexport | **Accounts Receivable Collections Analyst** | Atlanta, Georgia | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8991842828&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln International | **Associate, Capital Advisory** | Los Angeles, California | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1012644961&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | IMC | **Graduate Quantitative Researcher (PhD)** | Chicago, Illinois | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2271094439&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Lincoln International | **Associate, Capital Advisory** | Chicago, Illinois | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3427885490&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -633,6 +637,36 @@ Openings for recent graduates and people starting their careers.
 | ABC Legal Services | **HR Coordinator** | Seattle, Washington | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1003603077&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SupplyHouse.com | **Junior Recruiter** | Remote | 🏠 Remote | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1157705229&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
+<a name="readme-category-information-technology"></a>
+
+### Information Technology
+
+6 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Burson | **Data Platform Engineer (Account Executive) - Burson** | New York, New York | 🔀 Hybrid | 🆕 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5299561157&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Qualtrics | **Client Support Specialist** | South Bend, Indiana | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1043861699&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Nebius | **Associate Data Center Technician** | United States | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3344038602&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Nebius | **Associate Data Center Technician** | Oklahoma City, Oklahoma | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5700015666&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| RELEX Solutions | **Technical Consultant** | Atlanta, Georgia | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2963820253&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| New Era Technology | **IT Asset Coordinator - RTP, NC** | Durham, North Carolina | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2550452519&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
+<a name="readme-category-security-it-physical"></a>
+
+### Security (IT/Physical)
+
+6 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Fusion Worldwide | **Endpoint Security &amp; Vulnerability Analyst** | Boston, Massachusetts | 🏢 On-site | 🆕 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8600018011&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Recorded Future | **Fraud Analyst** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5772742273&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Concentric | **Residential Security Agent (Night Shift - San Francisco, CA)** | San Francisco, California | 🏢 On-site | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8501460489&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Cloudflare | **Cloudforce One REACT Analyst** | Austin, Texas / Washington D.C., District of Columbia | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8135046255&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| DoorDash USA | **Protective Services Associate** | San Francisco, California | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2617954782&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Rubrik | **Software Engineer - Product Platform Security** | Palo Alto, California | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3582611917&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
 <a name="readme-category-data-and-analytics"></a>
 
 ### Data and Analytics
@@ -646,20 +680,6 @@ Openings for recent graduates and people starting their careers.
 | Roblox | **\[2027\] Data Scientist - PhD Early Career - Safety** | San Mateo, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5856286431&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | IMC | **Graduate Quantitative Researcher (BS/MS)** | Chicago, Illinois | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6244648645&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | IMC | **Graduate Deep Learning Researcher - New York** | New York, New York | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8999423479&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
-<a name="readme-category-information-technology"></a>
-
-### Information Technology
-
-5 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Qualtrics | **Client Support Specialist** | South Bend, Indiana | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1043861699&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Nebius | **Associate Data Center Technician** | United States | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3344038602&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Nebius | **Associate Data Center Technician** | Oklahoma City, Oklahoma | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5700015666&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| RELEX Solutions | **Technical Consultant** | Atlanta, Georgia | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2963820253&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| New Era Technology | **IT Asset Coordinator - RTP, NC** | Durham, North Carolina | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2550452519&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-other-general"></a>
 
@@ -689,20 +709,6 @@ Openings for recent graduates and people starting their careers.
 | Reformation | **Product Development Assistant, Domestic** | Los Angeles, California | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9910590383&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Stripe | **Product Manager: New Grad Accelerator** | San Francisco, California / New York, New York +1 more | 🏢 On-site | 19 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3715676658&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-project-and-program-management"></a>
-
-### Project and Program Management
-
-5 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| ClinChoice | **Associate Project Manager** | Remote | 🏠 Remote | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5019480163&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Precision AQ | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1011975710&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Precision Medicine Group | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7037946340&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Telnyx | **Associate Technical Project Manager** | Remote | 🏠 Remote | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4342913834&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Lincoln Property Company | **Project Coordinator** | Atlanta, Georgia | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2412760505&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
 <a name="readme-category-r-d-research-and-science"></a>
 
 ### R&amp;D / Research and Science
@@ -730,31 +736,18 @@ Openings for recent graduates and people starting their careers.
 | Jane Street | **Teaching Assistant, Academy of Math and Programming (AMP)** | New York, New York | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1008299875&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Appian Corporation | **Enablement Specialist (December 2026 and May 2027 Grads)** | McLean, Virginia | 🔀 Hybrid | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7540577879&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-engineering-general"></a>
+<a name="readme-category-project-and-program-management"></a>
 
-### Engineering (General)
-
-4 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| openai | **2026 Data Center OpenHouse, Eastland, Texas** | Remote | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7209907827&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| McAdams | **Survey Instrument Operator** | Winston-Salem, North Carolina | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8282201833&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| CannonDesign | **Technology - Entry Level** | Buffalo, New York / Chicago, Illinois | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4112430747&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| CannonDesign | **Structural - Entry Level** | San Diego, California | — | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1083933299&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
-<a name="readme-category-security-it-physical"></a>
-
-### Security (IT/Physical)
+### Project and Program Management
 
 4 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Concentric | **Residential Security Agent (Night Shift - San Francisco, CA)** | San Francisco, California | 🏢 On-site | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8501460489&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Cloudflare | **Cloudforce One REACT Analyst** | Austin, Texas / Washington D.C., District of Columbia | 🔀 Hybrid | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8135046255&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DoorDash USA | **Protective Services Associate** | San Francisco, California | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2617954782&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Rubrik | **Software Engineer - Product Platform Security** | Palo Alto, California | — | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3582611917&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Precision AQ | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1011975710&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Precision Medicine Group | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7037946340&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Telnyx | **Associate Technical Project Manager** | Remote | 🏠 Remote | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4342913834&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Lincoln Property Company | **Project Coordinator** | Atlanta, Georgia | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2412760505&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-accounting-and-auditing"></a>
 
@@ -768,17 +761,17 @@ Openings for recent graduates and people starting their careers.
 | Fictiv | **Accounting Associate** | Schaumburg, Illinois | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6017614677&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Frazier &amp; Deeter | **Tax Associate** | Huntsville, Alabama | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7403671123&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-engineering-mechanical"></a>
+<a name="readme-category-engineering-general"></a>
 
-### Engineering - Mechanical
+### Engineering (General)
 
 3 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Fictiv | **Customer Support Engineer — Mechanical &amp; Industrial Products** | Schaumburg, Illinois | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9534538183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Nitricity | **Process Engineer I, Factory Engineering** | California | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8821745003&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Skydio | **Product Design Engineer (Early Career)** | San Mateo, California | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1474441625&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| openai | **2026 Data Center OpenHouse, Eastland, Texas** | Remote | 🏠 Remote | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7209907827&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| McAdams | **Survey Instrument Operator** | Winston-Salem, North Carolina | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8282201833&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| CannonDesign | **Structural - Entry Level** | San Diego, California | — | 16 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1083933299&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-administrative-and-office-support"></a>
 
@@ -812,6 +805,17 @@ Openings for recent graduates and people starting their careers.
 | --- | --- | --- | --- | ---: | :---: |
 | Cloudflare | **Data Center Operations Engineer** | Boston, Massachusetts / Dallas, Texas +1 more | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4730379412&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | CoreWeave | **Data Center Technician - Sandusky, OH** | Sandusky, Ohio | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4354597707&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
+<a name="readme-category-engineering-mechanical"></a>
+
+### Engineering - Mechanical
+
+2 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Fictiv | **Customer Support Engineer — Mechanical &amp; Industrial Products** | Schaumburg, Illinois | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9534538183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Skydio | **Product Design Engineer (Early Career)** | San Mateo, California | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1474441625&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-technical-support"></a>
 
@@ -885,4 +889,4 @@ Openings for recent graduates and people starting their careers.
 | Putnam | **Market Research Operations Associate** | Boston, Massachusetts | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3675176578&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 
-<!-- Pages build: 26631797f121447fc8f65dd81196c318bf06e9a776a7d8c5030299b21e1ac412 -->
+<!-- Pages build: 61d1c61b196ca7b05e03c8225a408b47cf25936121d29e7699abbd69e73bfb50 -->
