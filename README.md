@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-475-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-3-16a34a) ![Companies](https://img.shields.io/badge/Companies-134-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-474-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-3-16a34a) ![Companies](https://img.shields.io/badge/Companies-134-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -15,7 +15,7 @@ Openings for recent graduates and people starting their careers.
 | Jump to a category | | |
 | --- | --- | --- |
 | [Healthcare - Clinical](#readme-category-healthcare-clinical) · 107 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 76 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 61 |
-| [Customer Support and Success](#readme-category-customer-support-and-success) · 28 | [Engineering - Software](#readme-category-engineering-software) · 27 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 18 |
+| [Customer Support and Success](#readme-category-customer-support-and-success) · 27 | [Engineering - Software](#readme-category-engineering-software) · 27 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 18 |
 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 18 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 17 | [Real Estate](#readme-category-real-estate) · 16 |
 | [Operations](#readme-category-operations) · 13 | [Finance and Investment](#readme-category-finance-and-investment) · 10 | [Marketing and Communications](#readme-category-marketing-and-communications) · 10 |
 | [Consulting](#readme-category-consulting) · 8 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 7 | [Security (IT/Physical)](#readme-category-security-it-physical) · 7 |
@@ -302,7 +302,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Customer Support and Success
 
-28 listings · [Back to categories ↑](#browse-by-category)
+27 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -320,7 +320,6 @@ Openings for recent graduates and people starting their careers.
 | DigitalOcean | **Associate Cloud Support Engineer** | Boston, Massachusetts | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7742935865&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | DigitalOcean | **Associate Cloud Support Engineer** | San Francisco, California | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9902047506&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Uber Freight | **US Customs - Customs Entry Specialist** | Laredo, Texas | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3508922170&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Hudl | **Support Representative, Tier One (Youth, Club and High School)** | Lincoln, Nebraska | 🏢 On-site | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3661651756&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Guidepoint | **Client Service Healthcare Associate (December 2026 Graduates)** | Boston, Massachusetts | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1825407341&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Guidepoint | **Client Service Healthcare Associate (Class of 2027)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2486950183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Guidepoint | **Client Service Associate (Class of 2027)** | New York, New York | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3064533173&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
