@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-474-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-3-16a34a) ![Companies](https://img.shields.io/badge/Companies-134-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-450-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-132-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -14,14 +14,14 @@ Openings for recent graduates and people starting their careers.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 107 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 76 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 61 |
+| [Healthcare - Clinical](#readme-category-healthcare-clinical) · 87 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 76 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 59 |
 | [Customer Support and Success](#readme-category-customer-support-and-success) · 27 | [Engineering - Software](#readme-category-engineering-software) · 27 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 18 |
-| [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 18 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 17 | [Real Estate](#readme-category-real-estate) · 16 |
+| [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 18 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 16 | [Real Estate](#readme-category-real-estate) · 16 |
 | [Operations](#readme-category-operations) · 13 | [Finance and Investment](#readme-category-finance-and-investment) · 10 | [Marketing and Communications](#readme-category-marketing-and-communications) · 10 |
 | [Consulting](#readme-category-consulting) · 8 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 7 | [Security (IT/Physical)](#readme-category-security-it-physical) · 7 |
-| [Information Technology](#readme-category-information-technology) · 6 | [Data and Analytics](#readme-category-data-and-analytics) · 5 | [Project and Program Management](#readme-category-project-and-program-management) · 5 |
-| [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 5 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 4 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 4 |
-| [Education and Training](#readme-category-education-and-training) · 4 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 3 | [Product Management](#readme-category-product-management) · 3 |
+| [Information Technology](#readme-category-information-technology) · 6 | [Data and Analytics](#readme-category-data-and-analytics) · 5 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 5 |
+| [Accounting and Auditing](#readme-category-accounting-and-auditing) · 4 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 4 | [Education and Training](#readme-category-education-and-training) · 4 |
+| [Project and Program Management](#readme-category-project-and-program-management) · 4 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 3 | [Product Management](#readme-category-product-management) · 3 |
 | [Engineering - Hardware](#readme-category-engineering-hardware) · 2 | [Engineering - Mechanical](#readme-category-engineering-mechanical) · 2 | [Other / General](#readme-category-other-general) · 2 |
 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 1 | [Business Development](#readme-category-business-development) · 1 | [Engineering (General)](#readme-category-engineering-general) · 1 |
 | [General Management](#readme-category-general-management) · 1 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 1 | [Research and Science](#readme-category-research-and-science) · 1 |
@@ -31,7 +31,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Healthcare - Clinical
 
-107 listings · [Back to categories ↑](#browse-by-category)
+87 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -122,26 +122,6 @@ Openings for recent graduates and people starting their careers.
 | Family of Kidz | **Occupational Therapist (OT)** | Westchester County, New York | 🔀 Hybrid | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6276973658&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Family of Kidz | **Physical Therapist (PT)** | White Plains, New York | 🔀 Hybrid | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1301419703&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Family of Kidz | **Physical Therapist (PT)** | White Plains, New York | — | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6197778248&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Duluth, Minnesota | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1008964111&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Cleveland, Ohio | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1118475300&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Lubbock, Texas | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1156254490&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Rockingham, North Carolina | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1765524990&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | New Philadelphia, Ohio | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2115542403&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Evanston, Illinois | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2286962422&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Dental 365 | **Dental Assistant (Entry Level)** | Croton-on-Hudson, New York | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2341704440&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Pearland, Texas | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2407465628&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Midland, Texas | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3883550697&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Brooklyn Park, Minnesota | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3929158293&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Bel Air South, Maryland | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4156654001&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Kennewick, Washington | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4761750734&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Cornville, Arizona | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5468764389&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Quincy, Massachusetts | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5872185932&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Pittsfield, Massachusetts | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6876936648&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Steubenville, Ohio | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7092235891&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Spokane Valley, Washington | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7220418970&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Aurora, Colorado | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9052031729&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Minnetonka, Minnesota | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9116471620&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| BlueSky Telepsych | **Psychiatric Mental Health Nurse Practitioner (PMHNP)** | Abilene, Texas | 🏠 Remote | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9610088053&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-healthcare-non-clinical"></a>
 
@@ -232,7 +212,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Sales and Business Growth
 
-61 listings · [Back to categories ↑](#browse-by-category)
+59 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -295,8 +275,6 @@ Openings for recent graduates and people starting their careers.
 | Navan | **Sales Development Representative** | New York, New York | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5186466174&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | ClickHouse | **Account Executive, AI Native** | Austin, Texas | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1120327726&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Zinnia | **Associate II, Life Sales (Policygenius)** | Remote | 🏠 Remote | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3653682043&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datadog | **Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking** | Boston, Massachusetts | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3112150668&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datadog | **Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking** | Boston, Massachusetts | 🔀 Hybrid | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9314333410&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-customer-support-and-success"></a>
 
@@ -306,7 +284,7 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Supabase | **Support Associate** | Remote | 🏠 Remote | 🆕 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5569828245&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Supabase | **Support Associate** | Remote | 🏠 Remote | 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5569828245&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Uber Freight | **Customer Support Specialist (Transportation)** | Rogers, Arkansas | 🏢 On-site | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5752113561&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Jamf | **Technical Customer Support Associate** | Eau Claire, Wisconsin / Minneapolis, Minnesota | 🔀 Hybrid | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4355985734&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | GHX | **Managed Services Analyst II** | Remote | 🏠 Remote | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1153095304&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -405,8 +383,8 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Flexport | **Global Operations Specialist - Weekend Shift** | Los Angeles, California | 🏢 On-site | 🆕 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3689488216&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Flexport | **Global Operations Specialist - Weekend Shift** | Dallas, Texas | 🏢 On-site | 🆕 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9493265257&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Global Operations Specialist - Weekend Shift** | Los Angeles, California | 🏢 On-site | 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3689488216&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Global Operations Specialist - Weekend Shift** | Dallas, Texas | 🏢 On-site | 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9493265257&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Flexport | **Global Operations Specialist** | Dallas, Texas | 🏢 On-site | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9896151538&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Flexport | **Copy of Global Operations Specialist** | Denver, Colorado | 🏢 On-site | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1655597367&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | EOS IT Solutions | **Logistics Associate** | Hayward, California | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4095263596&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -428,7 +406,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Production and Manufacturing
 
-17 listings · [Back to categories ↑](#browse-by-category)
+16 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -448,7 +426,6 @@ Openings for recent graduates and people starting their careers.
 | Twist Bioscience | **Manufacturing Associate** | Portland, Oregon | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2183817863&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Twist Bioscience | **Manufacturing Associate - Characterization** | Portland, Oregon | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3373286863&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Twist Bioscience | **Manufacturing Associate - Oligo** | Portland, Oregon | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4702435936&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Lincoln Property Company | **Maintenance Technician** | Chantilly, Virginia | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1056958744&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-real-estate"></a>
 
@@ -613,20 +590,6 @@ Openings for recent graduates and people starting their careers.
 | IMC | **Graduate Quantitative Researcher (BS/MS)** | Chicago, Illinois | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6244648645&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | IMC | **Graduate Deep Learning Researcher - New York** | New York, New York | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8999423479&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-project-and-program-management"></a>
-
-### Project and Program Management
-
-5 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| FeverUp | **Junior Project Manager** | New York, New York | 🔀 Hybrid | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2532815555&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Precision AQ | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1011975710&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Precision Medicine Group | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7037946340&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Telnyx | **Associate Technical Project Manager** | Remote | 🏠 Remote | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4342913834&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Lincoln Property Company | **Project Coordinator** | Atlanta, Georgia | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2412760505&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
 <a name="readme-category-r-d-research-and-science"></a>
 
 ### R&amp;D / Research and Science
@@ -679,6 +642,19 @@ Openings for recent graduates and people starting their careers.
 | Anthropic | **Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning** | Remote | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1298877096&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Jane Street | **Teaching Assistant, Academy of Math and Programming (AMP)** | New York, New York | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1008299875&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Appian Corporation | **Enablement Specialist (December 2026 and May 2027 Grads)** | McLean, Virginia | 🔀 Hybrid | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7540577879&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
+<a name="readme-category-project-and-program-management"></a>
+
+### Project and Program Management
+
+4 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| FeverUp | **Junior Project Manager** | New York, New York | 🔀 Hybrid | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2532815555&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Precision AQ | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1011975710&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Precision Medicine Group | **Program Coordinator, Medical Communications** | Remote | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7037946340&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Telnyx | **Associate Technical Project Manager** | Remote | 🏠 Remote | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4342913834&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-design-ui-ux-graphic"></a>
 
