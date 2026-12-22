@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-1%2C047-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-186-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-1%2C045-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-185-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -15,7 +15,7 @@ Openings for recent graduates and people starting their careers.
 | Jump to a category | | |
 | --- | --- | --- |
 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 128 | [Operations](#readme-category-operations) · 114 | [Healthcare - Clinical](#readme-category-healthcare-clinical) · 94 |
-| [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 94 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 84 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 71 |
+| [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 93 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 84 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 71 |
 | [Customer Support and Success](#readme-category-customer-support-and-success) · 66 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 58 | [Marketing and Communications](#readme-category-marketing-and-communications) · 47 |
 | [Engineering - Software](#readme-category-engineering-software) · 32 | [Engineering (General)](#readme-category-engineering-general) · 32 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 18 |
 | [Engineering - Hardware](#readme-category-engineering-hardware) · 16 | [Real Estate](#readme-category-real-estate) · 16 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 14 |
@@ -23,7 +23,7 @@ Openings for recent graduates and people starting their careers.
 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 12 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 12 | [Other / General](#readme-category-other-general) · 11 |
 | [Security (IT/Physical)](#readme-category-security-it-physical) · 11 | [Engineering - Civil](#readme-category-engineering-civil) · 10 | [Project and Program Management](#readme-category-project-and-program-management) · 10 |
 | [Consulting](#readme-category-consulting) · 9 | [Information Technology](#readme-category-information-technology) · 9 | [Technical Support](#readme-category-technical-support) · 9 |
-| [Data and Analytics](#readme-category-data-and-analytics) · 7 | [General Management](#readme-category-general-management) · 6 | [Education and Training](#readme-category-education-and-training) · 5 |
+| [Data and Analytics](#readme-category-data-and-analytics) · 7 | [General Management](#readme-category-general-management) · 6 | [Education and Training](#readme-category-education-and-training) · 4 |
 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 3 | [Product Management](#readme-category-product-management) · 3 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 2 |
 | [Engineering - Electrical](#readme-category-engineering-electrical) · 2 | [Business Development](#readme-category-business-development) · 1 | [Engineering - Environmental](#readme-category-engineering-environmental) · 1 |
 | [Research and Science](#readme-category-research-and-science) · 1 |  |  |
@@ -395,7 +395,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Healthcare - Non-Clinical
 
-94 listings · [Back to categories ↑](#browse-by-category)
+93 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -492,7 +492,6 @@ Openings for recent graduates and people starting their careers.
 | Eurofins | **Laboratory Technician I** | Philadelphia, Pennsylvania | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3749587934&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | The Perfect Workout | **Entry Level Personal Trainer** | Dallas, Texas | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4170582895&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | White Glove Property Management | **Direct Support Professional 19** | Freeland, Maryland | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5684168681&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Hippocratic AI | **Associate Deployment Strategist** | Menlo Park, California | 🏢 On-site | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1113363026&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-supply-chain-logistics-and-procurement"></a>
 
@@ -1322,7 +1321,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Education and Training
 
-5 listings · [Back to categories ↑](#browse-by-category)
+4 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -1330,7 +1329,6 @@ Openings for recent graduates and people starting their careers.
 | IMC | **2027 US Chess Academy Interest Form** | Chicago, Illinois | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7830797962&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Anthropic | **Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning** | Remote | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1298877096&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Jane Street | **Teaching Assistant, Academy of Math and Programming (AMP)** | New York, New York | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1008299875&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Appian Corporation | **Enablement Specialist (December 2026 and May 2027 Grads)** | McLean, Virginia | 🔀 Hybrid | 21 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7540577879&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-design-ui-ux-graphic"></a>
 
