@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-1%2C028-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-34-16a34a) ![Companies](https://img.shields.io/badge/Companies-182-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-1%2C027-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-34-16a34a) ![Companies](https://img.shields.io/badge/Companies-182-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -14,7 +14,7 @@ Openings for recent graduates and people starting their careers.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Sales and Business Growth](#readme-category-sales-and-business-growth) · 129 | [Operations](#readme-category-operations) · 115 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 92 |
+| [Sales and Business Growth](#readme-category-sales-and-business-growth) · 129 | [Operations](#readme-category-operations) · 114 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 92 |
 | [Healthcare - Clinical](#readme-category-healthcare-clinical) · 91 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 87 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 68 |
 | [Customer Support and Success](#readme-category-customer-support-and-success) · 67 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 56 | [Marketing and Communications](#readme-category-marketing-and-communications) · 45 |
 | [Engineering (General)](#readme-category-engineering-general) · 33 | [Engineering - Software](#readme-category-engineering-software) · 32 | [Engineering - Hardware](#readme-category-engineering-hardware) · 15 |
@@ -170,7 +170,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Operations
 
-115 listings · [Back to categories ↑](#browse-by-category)
+114 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -254,7 +254,6 @@ Openings for recent graduates and people starting their careers.
 | Lincoln Property Company | **Maintenance Technician** | Weatherford, Texas | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4561652402&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SIXT | **Management Trainee** | San Francisco, California | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6645901790&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Deliveroo | **Site Associate - Battersea York Rd** | Acton, Massachusetts | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7393784825&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Holistic Industries | **Delivery Associate (Driver)** | New Castle, Pennsylvania | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7431743947&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Echodyne Corp | **Facilities Support Associate** | Woodinville, Washington | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7681043180&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Cottonwood Residential | **Maintenance Technician I at Pavilions Apartments** | Albuquerque, New Mexico | 🏢 On-site | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1126835180&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AbbVie | **Sample Receipt Coordinator** | North Chicago, Illinois | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1213151405&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
