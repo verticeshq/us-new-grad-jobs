@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-991-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-4-16a34a) ![Companies](https://img.shields.io/badge/Companies-185-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-987-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-4-16a34a) ![Companies](https://img.shields.io/badge/Companies-184-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -16,8 +16,8 @@ Openings for recent graduates and people starting their careers.
 | --- | --- | --- |
 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 127 | [Operations](#readme-category-operations) · 113 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 88 |
 | [Healthcare - Clinical](#readme-category-healthcare-clinical) · 87 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 84 | [Customer Support and Success](#readme-category-customer-support-and-success) · 66 |
-| [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 58 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 54 | [Marketing and Communications](#readme-category-marketing-and-communications) · 46 |
-| [Engineering (General)](#readme-category-engineering-general) · 33 | [Engineering - Software](#readme-category-engineering-software) · 28 | [Engineering - Hardware](#readme-category-engineering-hardware) · 15 |
+| [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 57 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 54 | [Marketing and Communications](#readme-category-marketing-and-communications) · 45 |
+| [Engineering (General)](#readme-category-engineering-general) · 32 | [Engineering - Software](#readme-category-engineering-software) · 28 | [Engineering - Hardware](#readme-category-engineering-hardware) · 15 |
 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 14 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 13 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 13 |
 | [Finance and Investment](#readme-category-finance-and-investment) · 13 | [Consulting](#readme-category-consulting) · 12 | [Engineering (Mechanical)](#readme-category-engineering-mechanical) · 12 |
 | [Technical Support](#readme-category-technical-support) · 12 | [Engineering - Civil](#readme-category-engineering-civil) · 11 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 11 |
@@ -25,7 +25,7 @@ Openings for recent graduates and people starting their careers.
 | [Real Estate](#readme-category-real-estate) · 9 | [Project and Program Management](#readme-category-project-and-program-management) · 8 | [Data and Analytics](#readme-category-data-and-analytics) · 6 |
 | [General Management](#readme-category-general-management) · 6 | [Product Management](#readme-category-product-management) · 5 | [Education and Training](#readme-category-education-and-training) · 4 |
 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 4 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 3 | [Business Development](#readme-category-business-development) · 2 |
-| [Engineering - Electrical](#readme-category-engineering-electrical) · 2 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 1 | [Research and Science](#readme-category-research-and-science) · 1 |
+| [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 1 | [Engineering - Electrical](#readme-category-engineering-electrical) · 1 | [Research and Science](#readme-category-research-and-science) · 1 |
 
 <a name="readme-category-sales-and-business-growth"></a>
 
@@ -650,7 +650,7 @@ Openings for recent graduates and people starting their careers.
 
 ### R&amp;D / Research and Science
 
-58 listings · [Back to categories ↑](#browse-by-category)
+57 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -665,7 +665,6 @@ Openings for recent graduates and people starting their careers.
 | Eurofins | **Molecular Technologist I-II- Gene Assembly and PCR Weekend shift** | Louisville, Kentucky | — | 17 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1890553992&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AECOM | **Entry-Level Environmental Scientist – Hiring Event with AECOM – Coral Gables, FL** | Coral Gables, Florida | 🔀 Hybrid | 17 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2252256925&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AECOM | **Entry-Level Geologist – Hiring Event with AECOM – Coral Gables, FL** | Coral Gables, Florida | 🔀 Hybrid | 17 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9213438762&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| AbbVie | **Associate Scientist II - Chemistry (HTE)** | North Chicago, Illinois | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1065884483&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AbbVie | **Associate Scientist II, Biologics Drug Product Development** | South San Francisco, California | 🏢 On-site | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7551886845&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Chemist, Entry Level** | Columbia, Missouri | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8459587444&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Associate Analytical Chemist - 2nd Shift** | Madison, Wisconsin | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9125823400&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -780,7 +779,7 @@ Openings for recent graduates and people starting their careers.
 
 ### Marketing and Communications
 
-46 listings · [Back to categories ↑](#browse-by-category)
+45 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -829,13 +828,12 @@ Openings for recent graduates and people starting their careers.
 | Elfbeauty | **Copywriter, rhode** | Beverly Hills, California | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4301163473&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Skillz Inc. | **Public Relations Associate** | Las Vegas, Nevada | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9336472119&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Burson | **Associate, Financial Communications, Litigation &amp; Government Investigations- Burson Buchanan** | New York, New York | 🔀 Hybrid | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1026431856&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| DEPT® | **Account Coordinator, Programmatic** | Portland, Oregon / Arizona +2 more | 🏠 Remote | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5709462901&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-engineering-general"></a>
 
 ### Engineering (General)
 
-33 listings · [Back to categories ↑](#browse-by-category)
+32 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -855,7 +853,6 @@ Openings for recent graduates and people starting their careers.
 | SGS | **Laboratory Technician - Automotive &amp; Hardgoods** | Fairfield, New Jersey | — | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4395919257&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Entry-Level Instrumentation Specialist** | Lancaster, Pennsylvania | — | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6600301948&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SGS | **Field Technician I** | Sophia, West Virginia | — | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8771831252&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Ramboll | **Associate Consultant, Air Quality** | Dublin, Ohio | — | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1117242437&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | AECOM | **Entry-Level Inspector** | Rocky Hill, Connecticut | — | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1160548186&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Intuitive Surgical India | **Field Service Engineer 2 - Weekend Shift** | Cincinnati, Ohio | — | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2413049463&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Western Digital | **Field Applications (Sales) Engineering** | San Jose, California | — | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5443050913&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -1311,17 +1308,6 @@ Openings for recent graduates and people starting their careers.
 | Everbridge | **Business Development Representative** | Remote | 🏠 Remote | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4960141310&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Sony Music Entertainment | **Coordinator, Film &amp; TV – Columbia Records** | Los Angeles, California | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1600085860&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
-<a name="readme-category-engineering-electrical"></a>
-
-### Engineering - Electrical
-
-2 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| AECOM | **Entry-Level Electrical Engineering** | Chelmsford, Massachusetts | 🏢 On-site | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1214288930&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| AECOM | **Electrical Engineering** | Dallas, Texas | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4551863982&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
 <a name="readme-category-architecture-and-interior-design"></a>
 
 ### Architecture and Interior Design
@@ -1331,6 +1317,16 @@ Openings for recent graduates and people starting their careers.
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
 | CannonDesign | **Interior Designer - Entry Level** | Dallas, Texas | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8152217336&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+
+<a name="readme-category-engineering-electrical"></a>
+
+### Engineering - Electrical
+
+1 listing · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| AECOM | **Entry-Level Electrical Engineering** | Chelmsford, Massachusetts | 🏢 On-site | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1214288930&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-research-and-science"></a>
 
