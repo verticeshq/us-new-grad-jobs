@@ -4,7 +4,7 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-987-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-4-16a34a) ![Companies](https://img.shields.io/badge/Companies-184-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-987-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-184-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -486,8 +486,8 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Sika AG | **Shipper Receiver** | Lewisville, Texas | — | 🆕 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5217144155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Sika AG | **Shipper Receiver** | Davenport, Florida | — | 🆕 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7911956520&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Shipper Receiver** | Lewisville, Texas | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5217144155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Shipper Receiver** | Davenport, Florida | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7911956520&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Sika AG | **Supply Chain Specialist** | Ames, Iowa | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1118977199&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Flexport | **Rotational Development Program** | San Francisco, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2358403716&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Enviri Corporation | **Environmental Driver Specialist CDLA** | Middletown, Ohio | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3659042851&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -654,7 +654,7 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Eurofins | **Laboratory Analyst I, Eurofins Environment Testing - Lima, OH** | Lima, Ohio | — | 🆕 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7733239724&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Laboratory Analyst I, Eurofins Environment Testing - Lima, OH** | Lima, Ohio | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7733239724&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Analytical Scientist – High-Resolution Mass Spectrometry** | San Diego, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2652648696&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Laboratory Analyst (PLM) - Eurofins Built Environment Testing East - Fort Lauderdale, FL** | Fort Lauderdale, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6816574118&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **High-Resolution Mass Spectrometry Scientist** | San Diego, California | — | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1601899464&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -984,7 +984,7 @@ Openings for recent graduates and people starting their careers.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Dental 365 | **Dental Front Desk Coordinator** | Westfield, New Jersey | — | 🆕 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3546047547&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **Dental Front Desk Coordinator** | Westfield, New Jersey | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3546047547&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Expeditors | **Customer Service Representative - Houston, Texas** | Houston, Texas | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9512639996&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Tricon Energy | **Workplace &amp; Facilities Coordinator** | Houston, Texas | — | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8141261240&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Commure | **Mail Scanning Operator (Temporary) - MTV** | Mountain View, California | 🏢 On-site | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1036738106&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
