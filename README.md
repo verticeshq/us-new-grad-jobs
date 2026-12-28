@@ -4,11 +4,70 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-924-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-8-16a34a) ![Companies](https://img.shields.io/badge/Companies-175-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-924-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-8-16a34a) ![Companies](https://img.shields.io/badge/Companies-175-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
+
+**Feed last refreshed:** Entry-level: 2026-12-28 14:00 UTC
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
 **More boards** · [India internships](https://github.com/verticeshq/india-internships) · [India entry-level](https://github.com/verticeshq/india-entry-level-jobs) · [US internships](https://github.com/verticeshq/us-internships)
+
+## Latest Jobs
+
+Showing up to 50 most recently posted jobs across all categories. These also appear in the category listings below.
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Enviri Corporation | **CDL B Driver** | East Syracuse, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097532873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Customer Success Coordinator** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5757366621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Events Assistant** | Arlington, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724263922&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Customer Service Associate** | Plano, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646993072&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Ramboll | **Consultant, Air Quality** | Seattle, Washington | 🔀 Hybrid | 26 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1890553183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Ramboll | **Consultant, Air Quality** | Denver, Colorado | 🔀 Hybrid | 26 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7412701348&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Ramboll | **Consultant, Air Quality** | Salt Lake City, Utah | 🔀 Hybrid | 26 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7869875467&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **Dental Front Desk Coordinator** | Westfield, New Jersey | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3546047547&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Shipper Receiver** | Lewisville, Texas | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5217144155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Laboratory Analyst I, Eurofins Environment Testing - Lima, OH** | Lima, Ohio | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7733239724&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Shipper Receiver** | Davenport, Florida | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7911956520&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Warehouse Loader (Full Time)** | California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093389926&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Supply Chain Specialist** | Ames, Iowa | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1118977199&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Sample Receiving Technician - Eurofins Drinking Water and Wastewater Southeast - Orlando (Altamonte Springs), FL** | Altamonte Springs, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1124791322&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Salt Lake City, Utah | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129533391&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Assistant Project Manager - Eurofins Drinking Water and Wastewater Central, LLC** | South Bend, Indiana | 🏠 Remote | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1148469666&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Ennoble Care | **SNF Advanced Provider (Sandusky, OH)** | Sandusky, Ohio | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1209243313&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SIXT | **Customer Service Return Agent** | Miami Beach, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1397188868&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Continental | **BestDrive Service Technician** | Grove City, Ohio | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1530225256&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Gardena, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2041663008&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Associate Analytical Chemist, Proximates - 2nd Shift** | Madison, Wisconsin | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2268459563&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Flexport | **Rotational Development Program** | San Francisco, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2358403716&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Analytical Scientist – High-Resolution Mass Spectrometry** | San Diego, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2652648696&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Oportun | **Bilingual English and Spanish Member Loyalty Representative (R14420)** | Houston, Texas | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3137659379&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Sample Receiving Technician - Eurofins Drinking Water and Wastewater Southeast – Ridgeland, MS** | Ridgeland, Mississippi | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3297241698&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Bulk Delivery Driver - CDL A** | Salt Lake City, Utah | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3409937142&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SGS | **Preparation Technician, Jr- Afternoon Shift** | Denver, Colorado | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3591097019&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Enviri Corporation | **Environmental Driver Specialist CDLA** | Middletown, Ohio | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3659042851&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Dental 365 | **Registered Dental Assistant (RDA)** | Somerset, New Jersey | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4205666655&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Smiths Group | **Customer Reliability Engineer or Technical Specialist (Entry-Level)** | Pasadena, Texas | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4226682662&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Financial Technology Partners | **Jr. Paralegal - Compliance &amp; Litigation** | New York, New York | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4281814396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Egis Group | **Entry Level Highway Engineer** | East Hartford, Connecticut | 🔀 Hybrid | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4419302408&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Juniper Square | **Order Operations Analyst** | Remote | 🏠 Remote | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4773518721&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee** | Sierra Vista, Arizona | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4806419279&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Santa Ana, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5141301901&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Collections Specialist - Eurofins Environment Testing - Barberton, OH** | Barberton, Ohio | 🏠 Remote | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5354873257&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Laboratory Analyst (PLM) - Eurofins Built Environment Testing East - Fort Lauderdale, FL** | Fort Lauderdale, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6816574118&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Ennoble Care | **Nurse Practitioner or Physician Assistant (Cleveland, OH)** | Cleveland, Ohio | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7078742586&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Technologist I** | Centennial, Colorado | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7159508796&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Riverside, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7285433470&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Informa Group Plc. | **Sales Development Representative - February Start** | Newton, Massachusetts | 🔀 Hybrid | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7449714409&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Expeditors | **Distribution Agent** | Humble, Texas | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7828596607&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Databricks | **AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)** | New York, New York / San Francisco, California | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8020208756&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Expeditors | **Critical Logistics Services Coordinator - Weekends** | Doral, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8955220915&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Expeditors | **Customer Service Representative - Houston, Texas** | Houston, Texas | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9512639996&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Perforce | **Associate IT Support Engineer** | Minneapolis, Minnesota | 🔀 Hybrid | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9578611802&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 ## Browse by category
 
