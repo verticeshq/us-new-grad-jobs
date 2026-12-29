@@ -4,9 +4,9 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-924-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-8-16a34a) ![Companies](https://img.shields.io/badge/Companies-175-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
+![Openings](https://img.shields.io/badge/Openings-923-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-1-16a34a) ![Companies](https://img.shields.io/badge/Companies-174-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
 
-**Feed last refreshed:** Entry-level: 2026-12-28 20:00 UTC
+**Feed last refreshed:** Entry-level: 2026-12-29 02:00 UTC
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -19,13 +19,13 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
 | Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Enviri Corporation | **CDL B Driver** | East Syracuse, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097532873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Customer Success Coordinator** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5757366621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Events Assistant** | Arlington, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724263922&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Customer Service Associate** | Plano, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646993072&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Enviri Corporation | **CDL B Driver** | East Syracuse, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097532873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Customer Success Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5757366621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Events Assistant** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724263922&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Customer Service Associate** | Plano, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646993072&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ramboll | **Consultant, Air Quality** | Seattle, Washington | 🔀 Hybrid | 26 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1890553183&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ramboll | **Consultant, Air Quality** | Denver, Colorado | 🔀 Hybrid | 26 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7412701348&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Ramboll | **Consultant, Air Quality** | Salt Lake City, Utah | 🔀 Hybrid | 26 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7869875467&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -84,7 +84,7 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | [Consulting](#readme-category-consulting) · 8 | [Data and Analytics](#readme-category-data-and-analytics) · 6 | [Project and Program Management](#readme-category-project-and-program-management) · 6 |
 | [General Management](#readme-category-general-management) · 5 | [Product Management](#readme-category-product-management) · 5 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 3 |
 | [Education and Training](#readme-category-education-and-training) · 3 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 3 | [Business Development](#readme-category-business-development) · 2 |
-| [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 1 | [Engineering - Electrical](#readme-category-engineering-electrical) · 1 | [Research and Science](#readme-category-research-and-science) · 1 |
+| [Engineering - Electrical](#readme-category-engineering-electrical) · 1 | [Research and Science](#readme-category-research-and-science) · 1 |  |
 
 <a name="readme-category-sales-and-business-growth"></a>
 
@@ -226,8 +226,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
 | Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Events Assistant** | Arlington, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724263922&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Events Assistant** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724263922&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Red Bull | **Warehouse Loader (Full Time)** | California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093389926&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Sample Receiving Technician - Eurofins Drinking Water and Wastewater Southeast – Ridgeland, MS** | Ridgeland, Mississippi | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3297241698&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Red Bull | **Bulk Delivery Driver - CDL A** | Salt Lake City, Utah | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3409937142&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -346,7 +346,7 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Enviri Corporation | **CDL B Driver** | East Syracuse, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097532873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Enviri Corporation | **CDL B Driver** | East Syracuse, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5097532873&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Sika AG | **Shipper Receiver** | Lewisville, Texas | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5217144155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Sika AG | **Shipper Receiver** | Davenport, Florida | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7911956520&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Sika AG | **Supply Chain Specialist** | Ames, Iowa | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1118977199&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -528,8 +528,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| FF Inc | **Customer Success Coordinator** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5757366621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Customer Service Associate** | Plano, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646993072&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Customer Success Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5757366621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Customer Service Associate** | Plano, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646993072&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SIXT | **Customer Service Return Agent** | Miami Beach, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1397188868&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Oportun | **Bilingual English and Spanish Member Loyalty Representative (R14420)** | Houston, Texas | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3137659379&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Weave | **Customer Success Specialist** | Lehi, Utah | 🔀 Hybrid | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3100113861&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -795,8 +795,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 🆕 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | EVERSANA | **Paid Search Associate Planner** | Chicago, Illinois | 🏠 Remote | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7693770314&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Communications Coordinator** | Rochester, New York | 🏢 On-site | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8086676453&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Informa Group Plc. | **Content Marketing Specialist** | Newton, Massachusetts | 🔀 Hybrid | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5977404785&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -1303,16 +1303,6 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | --- | --- | --- | --- | ---: | :---: |
 | Everbridge | **Business Development Representative** | Remote | 🏠 Remote | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4960141310&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Sony Music Entertainment | **Coordinator, Film &amp; TV – Columbia Records** | Los Angeles, California | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1600085860&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-
-<a name="readme-category-architecture-and-interior-design"></a>
-
-### Architecture and Interior Design
-
-1 listing · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| CannonDesign | **Interior Designer - Entry Level** | Dallas, Texas | — | 28 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8152217336&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 
 <a name="readme-category-engineering-electrical"></a>
 
