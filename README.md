@@ -4,9 +4,9 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-913-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-19-16a34a) ![Companies](https://img.shields.io/badge/Companies-176-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
+![Openings](https://img.shields.io/badge/Openings-913-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-1-16a34a) ![Companies](https://img.shields.io/badge/Companies-176-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
 
-**Feed last refreshed:** Entry-level: 2026-12-29 20:00 UTC
+**Feed last refreshed:** Entry-level: 2026-12-30 02:00 UTC
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -19,24 +19,24 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
 | Iterative Health | **Infusion RN - Rochester, NY - Per Diem** | Rochester, New York | — | 🆕 29 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1263865516&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| SIXT | **Fleet Support Administrator** | Honolulu, Hawaii | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044845500&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Merchandiser (Full Time)** | Ogden, Utah | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137333327&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Bosch Group | **Warehouse Associate II (1st Shift)** | West Memphis, Arkansas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2579200364&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Sika AG | **Customer Service Representative** | Ames, Iowa | 🏢 On-site | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2802432464&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Join the team! | **Sales Developement Representative (Entry-Level Tech Sales)** | Scottsdale, Arizona | 🏢 On-site | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3248793793&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Sales Trainee - Brooklyn, NY** | New York, New York | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3609012639&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Fresh Prints | **Influencer Marketing Coordinator (Jr. Associate)** | New York, New York | 🏠 Remote | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3744247282&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Datavant | **Health Information Specialist l** | Manchester, New Hampshire | 🏢 On-site | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4486450495&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| EVERSANA | **Associate Programmatic Media Trader** | Chicago, Illinois | 🏠 Remote | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4552127155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Merchandiser (Full Time)** | Scranton, Pennsylvania | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5394386746&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Cin7 | **Business Development Representative** | Denver, Colorado | 🔀 Hybrid | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5638703353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Soho House &amp; Co. | **Room Service Server (Part-Time) - Soho Beach House Miami** | Miami Beach, Florida | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5646672266&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Eurofins | **Microbiology Technician** | Houston, Texas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6295822538&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Eurofins | **Courier- Environmental Testing, New Hampshire** | Concord, New Hampshire | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6639967445&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Sales Trainee** | San Antonio, Texas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6709916516&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| SIXT | **Rental Sales Agent (Hartsfield-Jackson Atlanta International Airport)** | College Park, Georgia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6917728043&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Sales Trainee** | Little Rock, Arkansas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7111249441&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SIXT | **Fleet Support Administrator** | Honolulu, Hawaii | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044845500&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Ogden, Utah | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137333327&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Bosch Group | **Warehouse Associate II (1st Shift)** | West Memphis, Arkansas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2579200364&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Customer Service Representative** | Ames, Iowa | 🏢 On-site | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2802432464&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Join the team! | **Sales Developement Representative (Entry-Level Tech Sales)** | Scottsdale, Arizona | 🏢 On-site | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3248793793&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee - Brooklyn, NY** | New York, New York | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3609012639&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Fresh Prints | **Influencer Marketing Coordinator (Jr. Associate)** | New York, New York | 🏠 Remote | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3744247282&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Datavant | **Health Information Specialist l** | Manchester, New Hampshire | 🏢 On-site | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4486450495&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| EVERSANA | **Associate Programmatic Media Trader** | Chicago, Illinois | 🏠 Remote | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4552127155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Scranton, Pennsylvania | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5394386746&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Cin7 | **Business Development Representative** | Denver, Colorado | 🔀 Hybrid | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5638703353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Soho House &amp; Co. | **Room Service Server (Part-Time) - Soho Beach House Miami** | Miami Beach, Florida | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5646672266&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Microbiology Technician** | Houston, Texas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6295822538&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Courier- Environmental Testing, New Hampshire** | Concord, New Hampshire | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6639967445&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee** | San Antonio, Texas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6709916516&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SIXT | **Rental Sales Agent (Hartsfield-Jackson Atlanta International Airport)** | College Park, Georgia | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6917728043&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee** | Little Rock, Arkansas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7111249441&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -94,12 +94,12 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Join the team! | **Sales Developement Representative (Entry-Level Tech Sales)** | Scottsdale, Arizona | 🏢 On-site | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3248793793&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Sales Trainee - Brooklyn, NY** | New York, New York | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3609012639&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Cin7 | **Business Development Representative** | Denver, Colorado | 🔀 Hybrid | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5638703353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Sales Trainee** | San Antonio, Texas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6709916516&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| SIXT | **Rental Sales Agent (Hartsfield-Jackson Atlanta International Airport)** | College Park, Georgia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6917728043&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Sales Trainee** | Little Rock, Arkansas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7111249441&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Join the team! | **Sales Developement Representative (Entry-Level Tech Sales)** | Scottsdale, Arizona | 🏢 On-site | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3248793793&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee - Brooklyn, NY** | New York, New York | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3609012639&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Cin7 | **Business Development Representative** | Denver, Colorado | 🔀 Hybrid | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5638703353&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee** | San Antonio, Texas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6709916516&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SIXT | **Rental Sales Agent (Hartsfield-Jackson Atlanta International Airport)** | College Park, Georgia | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6917728043&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Sales Trainee** | Little Rock, Arkansas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7111249441&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Red Bull | **Merchandiser (Full Time)** | Salt Lake City, Utah | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129533391&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Red Bull | **Merchandiser (Full Time)** | Gardena, California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2041663008&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Red Bull | **Sales Trainee** | Sierra Vista, Arizona | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4806419279&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -225,11 +225,11 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Red Bull | **Merchandiser (Full Time)** | Ogden, Utah | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137333327&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Bosch Group | **Warehouse Associate II (1st Shift)** | West Memphis, Arkansas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2579200364&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Red Bull | **Merchandiser (Full Time)** | Scranton, Pennsylvania | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5394386746&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Eurofins | **Courier- Environmental Testing, New Hampshire** | Concord, New Hampshire | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6639967445&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Ogden, Utah | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1137333327&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Bosch Group | **Warehouse Associate II (1st Shift)** | West Memphis, Arkansas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2579200364&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Enviri Corporation | **Refurbishment Technician** | Richmond, Virginia | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4801855396&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Red Bull | **Merchandiser (Full Time)** | Scranton, Pennsylvania | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5394386746&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Courier- Environmental Testing, New Hampshire** | Concord, New Hampshire | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6639967445&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Events Assistant** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4510387423&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Events Assistant** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7724263922&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Red Bull | **Warehouse Loader (Full Time)** | California | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1093389926&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -436,8 +436,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Datavant | **Health Information Specialist l** | Manchester, New Hampshire | 🏢 On-site | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4486450495&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Eurofins | **Microbiology Technician** | Houston, Texas | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6295822538&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Datavant | **Health Information Specialist l** | Manchester, New Hampshire | 🏢 On-site | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4486450495&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Eurofins | **Microbiology Technician** | Houston, Texas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6295822538&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | PhyNet Dermatology LLC (External) | **Patient Services Representative - Front Desk -Milpitas, CA** | Milpitas, California | — | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1127698290&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Datavant | **Health Information Specialist I** | Columbia, Tennessee | 🏢 On-site | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2651848440&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Eurofins | **Laboratory Technician I** | Battle Creek, Michigan | — | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4560026830&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -523,8 +523,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Sika AG | **Customer Service Representative** | Ames, Iowa | 🏢 On-site | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2802432464&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Soho House &amp; Co. | **Room Service Server (Part-Time) - Soho Beach House Miami** | Miami Beach, Florida | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5646672266&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Sika AG | **Customer Service Representative** | Ames, Iowa | 🏢 On-site | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2802432464&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Soho House &amp; Co. | **Room Service Server (Part-Time) - Soho Beach House Miami** | Miami Beach, Florida | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5646672266&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Customer Success Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5757366621&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Customer Service Associate** | Plano, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9646993072&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | SIXT | **Customer Service Return Agent** | Miami Beach, Florida | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1397188868&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -788,8 +788,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Fresh Prints | **Influencer Marketing Coordinator (Jr. Associate)** | New York, New York | 🏠 Remote | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3744247282&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| EVERSANA | **Associate Programmatic Media Trader** | Chicago, Illinois | 🏠 Remote | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4552127155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| Fresh Prints | **Influencer Marketing Coordinator (Jr. Associate)** | New York, New York | 🏠 Remote | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3744247282&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| EVERSANA | **Associate Programmatic Media Trader** | Chicago, Illinois | 🏠 Remote | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4552127155&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Marketing Coordinator** | Buffalo, New York | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1017934705&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Marketing Coordinator** | Arlington, Texas | 🏢 On-site | 27 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1091981798&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | EVERSANA | **Paid Search Associate Planner** | Chicago, Illinois | 🏠 Remote | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7693770314&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
@@ -914,7 +914,7 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| SIXT | **Fleet Support Administrator** | Honolulu, Hawaii | — | 🆕 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044845500&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
+| SIXT | **Fleet Support Administrator** | Honolulu, Hawaii | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1044845500&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Dental 365 | **Dental Front Desk Coordinator** | Westfield, New Jersey | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3546047547&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Expeditors | **Customer Service Representative - Houston, Texas** | Houston, Texas | — | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9512639996&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Tricon Energy | **Workplace &amp; Facilities Coordinator** | Houston, Texas | — | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8141261240&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
