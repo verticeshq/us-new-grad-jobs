@@ -4,9 +4,9 @@
 
 Openings for recent graduates and people starting their careers.
 
-![Openings](https://img.shields.io/badge/Openings-872-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-25-16a34a) ![Companies](https://img.shields.io/badge/Companies-171-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
+![Openings](https://img.shields.io/badge/Openings-871-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-25-16a34a) ![Companies](https://img.shields.io/badge/Companies-171-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
 
-**Feed last refreshed:** Entry-level: 2026-12-31 11:00 UTC
+**Feed last refreshed:** Entry-level: 2026-12-31 20:00 UTC
 
 [Browse the job board](https://verticeshq.github.io/us-new-grad-jobs/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme#connect)
 
@@ -75,7 +75,7 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | --- | --- | --- |
 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 117 | [Operations](#readme-category-operations) · 108 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 76 |
 | [Customer Support and Success](#readme-category-customer-support-and-success) · 66 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 62 | [Healthcare - Clinical](#readme-category-healthcare-clinical) · 60 |
-| [Production and Manufacturing](#readme-category-production-and-manufacturing) · 50 | [Marketing and Communications](#readme-category-marketing-and-communications) · 45 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 43 |
+| [Production and Manufacturing](#readme-category-production-and-manufacturing) · 50 | [Marketing and Communications](#readme-category-marketing-and-communications) · 44 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 43 |
 | [Engineering (General)](#readme-category-engineering-general) · 32 | [Engineering - Software](#readme-category-engineering-software) · 24 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 16 |
 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 15 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 13 | [Engineering - Hardware](#readme-category-engineering-hardware) · 12 |
 | [Engineering - Mechanical](#readme-category-engineering-mechanical) · 12 | [Technical Support](#readme-category-technical-support) · 12 | [Engineering - Civil](#readme-category-engineering-civil) · 10 |
@@ -692,7 +692,7 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 ### Marketing and Communications
 
-45 listings · [Back to categories ↑](#browse-by-category)
+44 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -734,7 +734,6 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | FF Inc | **Brand Experience Associate** | Dallas, Texas | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8824097908&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | FF Inc | **Promotions Associate** | New York, New York | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9791824730&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Entrata | **Social Media Specialist** | Lehi, Utah | 🔀 Hybrid | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2885392632&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
-| Skydio | **Field Marketing Associate** | Remote | 🏠 Remote | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9333606939&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Nebius | **Communications Associate** | California / San Francisco, California | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1129614690&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Power Digital | **Fashion Paid Advertising Specialist, Client Experience** | Remote | 🏠 Remote | 5 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1406141864&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
 | Monks | **Associate Media Buyer, Video &amp; OOH** | United States | 🔀 Hybrid | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1393598101&utm_source=github&utm_medium=job_board&utm_campaign=us_entry-level&utm_content=readme) |
